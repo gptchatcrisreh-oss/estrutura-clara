@@ -1,3 +1,7 @@
+# Estrutura Clara V7.4 — pacote completo GitHub Pages
+
+Publique o conteúdo na raiz. Abra V7.3 e gere o cenário para salvar parâmetros. Abra V7.4 e clique GERAR COMPARAÇÃO V7.4. Compare as seis alternativas idealizadas, com recálculo do peso próprio e reações. Seleção local por massa e triagem elástica; não é dimensionamento normativo. Mantém geometria e apoios; redução de vãos não implementada. Seções e lábios assumidos (75×40×15, 100×50×17, 150×50×20, espessura 1,90 mm), sem catálogo. Mudança de altura de seção exige compatibilização geométrica. Não aplicar cargas ao concreto. Guarde backups localmente; não publique JSON privado. NÃO EXECUTAR.
+
 # Estrutura Clara V7.3 — pacote completo GitHub Pages
 
 Extraia e publique todos os arquivos na raiz, mantendo backup JSON local. V7.3 acrescenta cenários uniformes de sobrecarga e vento com coeficientes fornecidos, não cálculo normativo completo. Exemplo didático é fictício. Não altera elementos do concreto. Não executar.
