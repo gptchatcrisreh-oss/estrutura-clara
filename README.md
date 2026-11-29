@@ -1,3 +1,7 @@
+# Estrutura Clara V7.3 — pacote completo GitHub Pages
+
+Extraia e publique todos os arquivos na raiz, mantendo backup JSON local. V7.3 acrescenta cenários uniformes de sobrecarga e vento com coeficientes fornecidos, não cálculo normativo completo. Exemplo didático é fictício. Não altera elementos do concreto. Não executar.
+
 # Estrutura Clara V7.2 — pacote completo GitHub Pages
 
 Extraia o ZIP e envie o conteúdo à raiz do repositório. Configure Pages: main / (root). Preserve o backup JSON local e importe-o se necessário; não publique backups privados. Plantas e dados incorporados no site são públicos.
