@@ -32,3 +32,12 @@ Importe localmente o backup estrutura-clara-backup-V69(1).json (não publique o 
 
 ## V7.1
 Mantenha a V7.0 disponível. Importe o backup local V7.0 ou use os dados já salvos no navegador. Selecione GERAR ESTUDO OTIMIZADO V7.1. Não publique a memória JSON do usuário. Eixos sobrepostos são unidos, conservando as áreas tributárias e todos os apoios geométricos. Propriedades brutas do U enrijecido calculadas por linha média idealizada, sem raios de dobra. Q, fy e W não foram presumidos; W, se informado, é um cenário vertical uniforme isolado. Não é verificação normativa; não executar. Testes numéricos realizados com a memória V7.0 enviada. Teste de interface bloqueado pelo ambiente do navegador.
+
+# V8.0 — Central consolidada
+
+1. Publique todos os arquivos na raiz, preservando o backup JSON local. Atualize com Ctrl+F5. A central V8.0 fica no topo.
+2. Clique GERAR ESTUDO CONSOLIDADO V8.0. Se faltarem parâmetros, salve na V7.3. Os cenários didáticos NÃO representam ações reais da obra.
+3. A central compara as seções V7.4, calcula envoltórias verticais indicativas, reações de base e incrementos em vigas e pilares por pórtico linear, mantendo o cadastro intacto. O cálculo não soma automaticamente as cargas anteriores: evita duplicação.
+4. Exporta memória JSON, quantitativos CSV, planta de eixos DXF em metros e relatório imprimível (salvar como PDF no navegador). Os módulos anteriores de formas, armaduras, quantitativos e CAD permanecem acessíveis; seus resultados não incorporam a cobertura. DWG nativo não implementado.
+5. Capacidades e fatores de combinações podem ser informados em JSON, sem valores fictícios de resistência. A central não determina capacidades normativas automaticamente. Comparações isoladas não são aprovação. Ações por zonas, estabilidade local/distorcional/global, flexão biaxial/torção, contraventamentos, ligações, ancoragens completas, concreto, fundações e sondagem local continuam pendentes. Engenheiro responsável e ART necessários. NÃO EXECUTAR.
+6. Os arquivos públicos existentes da V7.4 foram preservados. Não publique arquivos privados de memória ou backup. Nenhum backup novo foi incorporado ao pacote.
