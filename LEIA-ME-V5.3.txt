@@ -1,0 +1,11 @@
+Estrutura Clara V5.3
+
+Atualização das pranchas agrupadas:
+- vigas e baldrames agora são agrupados por seção, armadura-base E vão/comprimento típico;
+- pilares continuam separados por seção e altura;
+- sapatas e lajes seguem agrupadas por geometria equivalente.
+
+Importante:
+- as pendências normativas reais não foram ocultadas;
+- foram corrigidas as pendências de agrupamento inadequado por comprimentos diferentes;
+- revisão técnica continua obrigatória antes da execução.

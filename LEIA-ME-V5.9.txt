@@ -1,0 +1,12 @@
+ESTRUTURA CLARA V5.9 — Central de agentes especializados
+Base: ZIP V5.8; modelo Águas Lindas e todos os módulos anteriores preservados.
+
+Uso: confirme hipóteses na seção V5.7 e V5.8; na central V5.9, revise os casos explícitos de ELU/ELS (os dois iniciais são hipóteses de estudo) e clique EXECUTAR TODOS OS AGENTES. Filtre por especialidade, situação e elemento. Exporte a memória JSON ou imprima o relatório. Nenhum agente altera seções e armaduras automaticamente. As pranchas A0 anteriores continuam exportáveis; a envoltória V5.9 é um relatório de revisão separado e não alimenta automaticamente os desenhos.
+
+Implementações: casos de carga explícitos e envoltórias; propostas preliminares de flexão/cortante e torção; estimativa de seção fissurada e tensão no aço; triagem de ancoragem; análise seccional de pilares sob casos informados e amplificação de Euler separada; sobreposições de sapatas em planta, pressões e comparações de punção; lajes/baldrames isolados; auditoria de pendências.
+
+Punção: comparação didática das tensões médias nos contornos C e C' (a 2d) sem redução de carga por reação do solo. Não valida transferência de momentos, bordas ou armaduras de punção. A comparação pode resultar em revisão conservadora. Não autoriza dimensionamento definitivo. A rigidez de seção fissurada não representa flecha de longo prazo ou abertura de fissuras. A carga horizontal informada é distribuída igualmente no topo, não é cálculo de vento. Combinações não são produzidas automaticamente segundo norma. Os agentes são rotinas JavaScript, não modelos de IA ou serviços externos. Nenhuma aprovação integral.
+
+Referências consultadas: Bastos, P. S. (UNESP), Estruturas de Concreto II: https://wwwp.feb.unesp.br/pbastos/pag_concreto2.htm; Vigas de Concreto Armado: https://wwwp.feb.unesp.br/pbastos/concreto2/Vigas.pdf; Sapatas de Fundação, seção 1.6.4: https://wwwp.feb.unesp.br/pbastos/concreto3/Sapatas.pdf; Catálogo ABNT https://www.abntcatalogo.com.br/; ABECE https://site.abece.com.br/normas-tecnicas/. Apostilas não substituem o texto vigente da NBR 6118:2026, 8681:2025, 6123:2023, 6120 e 6122.
+
+Teste: 7 scripts de teste Node.js aprovados; exemplo didático 341 registros, 120 comparações parciais, 4 alertas de sobreposição e 217 pendências. A abertura em navegador foi bloqueada pelo ambiente; teste de interface e publicação não realizados. Não utilizar para execução sem revisão do profissional responsável.

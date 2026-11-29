@@ -1,0 +1,12 @@
+ESTRUTURA CLARA V5.6 — PROPOSTAS PRELIMINARES DE ARMADURAS PELO PÓRTICO 3D
+1. Abra o modelo de Águas Lindas ou importe seu backup.
+2. Na tela simplificada, localize Dimensionamento de armaduras · motor 3D.
+3. Confira cargas, dimensões, material CA-50 inclusive estribos, agregado e hipóteses; confirme a caixa.
+4. Execute CALCULAR ARMADURAS PELO PÓRTICO 3D e confira as propostas.
+5. Aplique somente após conferência; é possível desfazer a última aplicação enquanto não houver outras alterações.
+6. Gere as pranchas. Os dados de barras e espaçamento são cadastrados no modelo e aparecem nos desenhos.
+7. Exporte a memória JSON e o backup. Não use o agente antigo para sobrescrever as propostas sem revisar as hipóteses de cálculo.
+
+Escopo: análise elástica gravitacional com bases engastadas, seções brutas e combinação G/Q simplificada. Flexão simples de seção retangular, bloco retangular de tensões e critérios de triagem (inclusive taxa mínima indicativa de 0,15%); uma camada de barras por face; cisalhamento vertical isolado com estribo de dois ramos. Sem certificação normativa. Aço longitudinal e transversal CA-50, C20–C50. Não inclui vento, interação axial/flexão/cisalhamento/torção, segunda ordem, detalhamento de ancoragens, emendas, corte, ELS ou dimensionamento completo dos outros elementos. Não inferir tensão admissível do solo. As reações de sapatas exibidas são da superestrutura apenas.
+
+Testes: node teste56.js; 39 propostas em 148 elementos; nove pranchas; interface testada em Chromium com HTML e scripts carregados em memória (acesso direto bloqueado). Sem aprovação para execução.

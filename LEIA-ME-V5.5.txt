@@ -1,0 +1,5 @@
+ESTRUTURA CLARA V5.5 — PRANCHAS A0 POR TIPO
+Base: V5.4, modelo Águas Lindas 10 x 20 m.
+Gerar plantas: quatro plantas gerais e pranchas A0 por tipo, com detalhes individuais, cotas reais, identificação dos apoios e quadro lateral. Quando a capacidade da folha for excedida, gera folhas adicionais. Escalas gráficas indicadas em cada detalhe; imprimir em A0 a 100%, sem ajustar. As plantas gerais são ajustadas à folha e não têm escala garantida. Cortes ampliados no DXF (dimensões anotadas são reais).
+Quadro de aço: N1 superior, N2 inferior e N3 estribo, com os dados cadastrados. Comprimentos de corte, dobras, ancoragens, quantitativos de estribos e armaduras não dimensionadas permanecem pendentes; não inventa dados. Aço reto desenhado apenas quando há dados compatíveis. Não usar para execução sem revisão do responsável técnico.
+Testes: geração em Node com o modelo padrão (148 elementos, 9 folhas) e auditoria do DXF com ezdxf (sem erros ou reparos). Renderização do exemplo PDF conferida. A abertura do site em navegador de teste foi bloqueada pelo ambiente; não testado no endereço publicado nem no AutoCAD.

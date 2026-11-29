@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'),{run}=require('./grelha.js');
+const E=25e6,w=.2,h=.4,EI=E*w*h**3/12;
+const close=(a,b,t=1e-7)=>assert.ok(Math.abs(a-b)<t*Math.max(1,Math.abs(b)),`${a} != ${b}`);
+const beam={id:'H',a:'P1',b:'P2',L:6,tx:1,ty:0,w,h,G:10,Q:0};
+let x=run([beam],[],{E,gg:1,gq:1,mode:'simple'}).out.get('H');close(x.positive,45);close(x.ra,30);close(x.deflection,5*10*6**4/(384*EI));close(x.torque,0);
+x=run([beam],[],{E,gg:1,gq:1,mode:'fixed'}).out.get('H');close(x.positive,15);close(x.negative,30);close(x.deflection,10*6**4/(384*EI));
+let branch={id:'S',a:'P3',b:'@H',L:3,tx:0,ty:1,w,h,G:10,Q:0},l={from:'S',end:'b',to:'H',f:.5};
+let art=run([{...beam,G:0},branch],[{...l,kind:'articulada'}],{E,gg:1,gq:1,mode:'simple'});close(art.links[0].U,15);close(art.links[0].T,0);close(art.out.get('H').positive,22.5);close(art.externalG,30);
+let rigid=run([{...beam,G:0,h:.6},branch],[{...l,kind:'monolitica'}],{E,gg:1,gq:1,mode:'fixed'});assert.ok(Math.abs(rigid.links[0].T)>0.1);assert.ok(rigid.out.get('H').torque>0);close(rigid.externalG,30);close(rigid.out.get('H').torque,Math.abs(rigid.links[0].T)/2);
+let semi=run([{...beam,G:0,h:.6},branch],[{...l,kind:'semirrigida',k:1000}],{E,gg:1,gq:1,mode:'fixed'});assert.ok(Math.abs(semi.links[0].T)>0&&Math.abs(semi.links[0].T)<Math.abs(rigid.links[0].T));close(semi.externalG,30);
+assert.throws(()=>run([beam,branch],[{...l,kind:'semirrigida',k:0}],{E}),/rigidez/);
+console.log('6 casos: biapoiada, biengastada, articulada, monolítica, semirrígida e rigidez inválida.');console.log('T artic/semirrígida/rígida kN.m:',art.links[0].T,semi.links[0].T,rigid.links[0].T);console.log('T interna máxima receptora rígida:',rigid.out.get('H').torque);
+const simple=run([beam],[],{E,gg:1,gq:1,mode:'simple'}).out.get('H');close(simple.diagram[50].M,45);close(simple.diagram[0].V,30);close(simple.diagram.at(-1).V,-30);close(simple.diagram[50].D,1000*5*10*6**4/(384*EI));let mid=art.out.get('H').diagram.filter(z=>Math.abs(z.x-3)<1e-10);assert.equal(mid.length,2);close(mid[0].V-mid[1].V,15);close(mid[0].M,mid[1].M);let td=rigid.out.get('H').diagram;close(Math.max(...td.map(z=>Math.abs(z.T))),rigid.out.get('H').torque);console.log('Diagramas: momento, cortante, deslocamento, salto de carga e torque conferidos.');

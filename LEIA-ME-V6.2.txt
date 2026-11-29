@@ -1,0 +1,10 @@
+ESTRUTURA CLARA V6.2 — integração do fluxo de cálculo.
+
+1. Exporte o backup antes de publicar. As chaves de armazenamento e o modelo padrão de Águas Lindas permanecem inalterados.
+2. Confirme os dados de materiais, cargas, casos de carga e hipóteses no módulo V5.7 e na central.
+3. Clique em CALCULAR, DIMENSIONAR E ATUALIZAR PRANCHAS. Confirme a aplicação de propostas de estudo; o sistema reexecuta os agentes, atualiza a verificação e gera as pranchas.
+4. Use Exportar CAD atualizado ou Exportar PDF atualizado. A exportação de revisão continua disponível também nos módulos antigos.
+
+O relatório consolida duplicatas exatas e associa evidências de agentes a requisitos ainda abertos. Não promove resultados parciais a aprovados. O quadro de aço informa comprimentos retas GEOMÉTRICOS e quantidade teórica de estribos no intervalo entre eixos; não são comprimento de fabricação, distribuição normativa por zonas ou lista de corte e dobra. As pendências de ancoragens, estabilidade, torção, fundações, punção, solo e validação normativa permanecem. Não executar sem projeto validado por profissional habilitado.
+
+Testes: node teste61.js; node teste62.js. O teste da interface Chromium foi bloqueado por política do ambiente. Não houve publicação online.

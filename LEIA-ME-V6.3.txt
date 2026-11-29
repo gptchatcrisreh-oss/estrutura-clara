@@ -1,0 +1,9 @@
+ESTRUTURA CLARA V6.3 — PRESERVAÇÃO DO BACKUP E LAJES X/Y
+
+Publicar o ZIP completo, com index.html na raiz. O armazenamento local continua com a mesma chave; modelos existentes têm prioridade. Em outro domínio, o backup fornecido pelo usuário é o modelo inicial. Para carregar explicitamente a cópia incorporada, use o botão da seção V6.3, após exportar backup de alterações posteriores. A cópia original sem alterações está em backup-usuario-original.json.
+
+V33 e V39 protegidas contra substituição pelos agentes automáticos (rotinas de propostas antigas, EC56 e EC60); a proteção pode ser desmarcada individualmente. Edicão manual continua disponível. Nenhuma mudança de carga ou geometria foi aplicada ao backup. Os parâmetros de formulários não exportados no JSON original não são recuperáveis pelo arquivo.
+
+Lajes: configuração individual de quatro bordas. O motor calcula placa retangular elástica de Navier (quatro apoios simples) ou faixa biapoiada em direção única com as outras bordas livres. Apoios engastados/contínuos ou incompatíveis ficam pendentes. Verifica cobertura geométrica de bordas por vigas; não comprova vínculos reais. Apoios começam não confirmados. As propostas de aço são parciais; não se aplicam automaticamente. As reações bidirecionais não são transferidas ao pórtico. Armaduras negativas de continuidade, ELS integral, ancoragens, cargas reais, vento, solo e fundações continuam pendentes. Não usar para execução.
+
+Teste numérico: node teste63.js. Testes históricos usam fixture V6.2 separada. Teste de interface em Chromium com scripts locais incorporados: carregamento, trava e cálculo individual L1. Publicação no servidor não testada.

@@ -1,0 +1,12 @@
+ESTRUTURA CLARA V5.8 — estudo preliminar
+1. Carregue o modelo de Águas Lindas. Confirme os dados no módulo V5.7, incluindo a hipótese de baldrames sem apoio do solo somente se aplicável. Execute o módulo V5.8 após confirmar a direção e os vínculos reais das lajes. A opção EI efetivo é hipótese de estudo, não valor normativo automático.
+2. Os novos resultados são propostas e comparações parciais, disponíveis na memória JSON e em notas nas pranchas A0. Não são aplicados automaticamente à armadura definitiva. O cálculo de gancho e transpasse é separado; não comprova ancoragem efetiva nem gera lista de corte aprovada. As estimativas de q/k dependem de parâmetro geotécnico específico de cada sapata, além de solo confirmado. Não usar laudo de outra obra.
+3. Pendentes: combinações completas de ações, vento, estabilidade e segunda ordem normativas, interação resistente completa N-M-V-T, detalhamento das barras e estribos (inclusive ancoragens e emendas reais), punção resistente, recalques reais, armadura de distribuição, continuidade e ELS de lajes, interação solo-estrutura. Não há aprovação normativa integral. Pranchas disponíveis para revisão técnica, não para execução sem aprovação.
+4. Referências didáticas de Paulo Sérgio Bastos (UNESP), a conferir com as edições vigentes das normas:
+https://wwwp.feb.unesp.br/pbastos/concreto2/Ancoragem.pdf
+https://wwwp.feb.unesp.br/pbastos/concreto2/Torcao.pdf
+https://wwwp.feb.unesp.br/pbastos/concreto2/Pilares.pdf
+https://wwwp.feb.unesp.br/pbastos/concreto1/Lajes.pdf
+https://wwwp.feb.unesp.br/pbastos/concreto3/Sapatas.pdf
+https://wwwp.feb.unesp.br/pbastos/concreto2/Vigas.pdf
+5. Testes: node teste58.js; node teste57.js; node teste56.js; node teste50.js. Resultados de referência e geração CAD testados em Node. Não equivale a validação profissional.

@@ -1,0 +1,5 @@
+ESTRUTURA CLARA 5.4 — ÁGUAS LINDAS 10 x 20 m
+Novo exemplo inicial: Counter({'viga': 39, 'baldrame': 39, 'pilar': 30, 'sapata': 30, 'laje': 10}). Área de lajes proposta: 96.10 m².
+Fonte: PDF cotado anexado, páginas 1 e 2. Frente X=20. Y estrutural = 10 - Y da prancha. Eixos H1–H12 e V1–V7 e apoios adicionais identificados no JSON. Garagem, piscina e circulação aberta excluídas dos painéis.
+Cargas fictícias: lajes 12 cm, G adicional 1,35 kN/m² e Q 1,50 kN/m², paredes equivalentes 3,5 kN/m nos baldrames dos eixos de fechamento; não representa levantamento real. Seções preliminares e sapatas marcadoras; aço não dimensionado, solo em branco. Sem vento. NÃO EXECUTAR. O pórtico 3D e o dimensionamento antigo continuam separados.
+Projetos salvos localmente preservados. Para carregar o novo modelo, clique CARREGAR ÁGUAS LINDAS após backup. PDF e imagem incluídos.

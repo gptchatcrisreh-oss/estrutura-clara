@@ -1,0 +1,2321 @@
+{
+  "version": 1,
+  "name": "NOVA PLANTA — residência com garagem | estudo preliminar",
+  "fck": 30,
+  "fyk": 500,
+  "density": 25,
+  "gg": 1.4,
+  "gq": 1.4,
+  "elements": [
+    {
+      "id": "P1",
+      "type": "pilar",
+      "x": 3.013699,
+      "y": 12.351598,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 46.846548480308215
+    },
+    {
+      "id": "P2",
+      "type": "pilar",
+      "x": 7.511416,
+      "y": 12.351598,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 35.50944698030821
+    },
+    {
+      "id": "P3",
+      "type": "pilar",
+      "x": 7.511416,
+      "y": 9.497717,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 43.92767191780821
+    },
+    {
+      "id": "P4",
+      "type": "pilar",
+      "x": 8.652968,
+      "y": 9.497717,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 22.628670000000007
+    },
+    {
+      "id": "P5",
+      "type": "pilar",
+      "x": 11.73516,
+      "y": 9.497717,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 72.58193510616438
+    },
+    {
+      "id": "P6",
+      "type": "pilar",
+      "x": 16.09589,
+      "y": 9.497717,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 67.21427366267122
+    },
+    {
+      "id": "P7",
+      "type": "pilar",
+      "x": 18.515982,
+      "y": 9.497717,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 31.86174107363013
+    },
+    {
+      "id": "P8",
+      "type": "pilar",
+      "x": 3.013699,
+      "y": 8.105023,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 42.81544066780822
+    },
+    {
+      "id": "P9",
+      "type": "pilar",
+      "x": 4.931507,
+      "y": 8.105023,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 33.86885999058218
+    },
+    {
+      "id": "P10",
+      "type": "pilar",
+      "x": 7.511416,
+      "y": 8.105023,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 24.7270155625
+    },
+    {
+      "id": "P11",
+      "type": "pilar",
+      "x": 8.652968,
+      "y": 8.105023,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 53.29753594520547
+    },
+    {
+      "id": "P12",
+      "type": "pilar",
+      "x": 3.767123,
+      "y": 5.022831,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 31.229685215753427
+    },
+    {
+      "id": "P13",
+      "type": "pilar",
+      "x": 4.931507,
+      "y": 5.022831,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 32.51326624058218
+    },
+    {
+      "id": "P14",
+      "type": "pilar",
+      "x": 7.39726,
+      "y": 5.022831,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 50.13492868407534
+    },
+    {
+      "id": "P15",
+      "type": "pilar",
+      "x": 8.652968,
+      "y": 5.022831,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 45.26532844520547
+    },
+    {
+      "id": "P16",
+      "type": "pilar",
+      "x": 10.296804,
+      "y": 5.022831,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 51.83627280136986
+    },
+    {
+      "id": "P17",
+      "type": "pilar",
+      "x": 11.73516,
+      "y": 5.022831,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 67.44494916866437
+    },
+    {
+      "id": "P18",
+      "type": "pilar",
+      "x": 14.452055,
+      "y": 5.022831,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 47.376983811643825
+    },
+    {
+      "id": "P19",
+      "type": "pilar",
+      "x": 16.09589,
+      "y": 5.022831,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 89.36006203510271
+    },
+    {
+      "id": "P20",
+      "type": "pilar",
+      "x": 18.515982,
+      "y": 5.022831,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 49.79987184246575
+    },
+    {
+      "id": "P21",
+      "type": "pilar",
+      "x": 3.767123,
+      "y": 1.506849,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 35.08242427825343
+    },
+    {
+      "id": "P22",
+      "type": "pilar",
+      "x": 7.39726,
+      "y": 1.506849,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 54.52277243407534
+    },
+    {
+      "id": "P23",
+      "type": "pilar",
+      "x": 10.296804,
+      "y": 1.506849,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 58.04346498886986
+    },
+    {
+      "id": "P24",
+      "type": "pilar",
+      "x": 14.452055,
+      "y": 1.506849,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 49.62441506164382
+    },
+    {
+      "id": "P25",
+      "type": "pilar",
+      "x": 16.09589,
+      "y": 1.506849,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 37.9908227474315
+    },
+    {
+      "id": "P26",
+      "type": "pilar",
+      "x": 18.515982,
+      "y": 1.506849,
+      "w": 25,
+      "h": 30,
+      "length": 2.8,
+      "g": 26.969524518835613
+    },
+    {
+      "id": "V1",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P1",
+      "b": "P2",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V2",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 9.78253424657534,
+      "q": 3.3732876712328763,
+      "a": "P1",
+      "b": "P8",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V3",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 9.78253424657534,
+      "q": 3.3732876712328763,
+      "a": "P2",
+      "b": "P3",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V4",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P3",
+      "b": "P4",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V5",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 12.265410958904106,
+      "q": 4.22945205479452,
+      "a": "P3",
+      "b": "P10",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V6",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P4",
+      "b": "P5",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V7",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 9.186643835616437,
+      "q": 3.167808219178082,
+      "a": "P4",
+      "b": "P11",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V8",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P5",
+      "b": "P6",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V9",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 16.18835616438356,
+      "q": 5.582191780821917,
+      "a": "P5",
+      "b": "P17",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V10",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P6",
+      "b": "P7",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V11",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 14.748287671232873,
+      "q": 5.085616438356164,
+      "a": "P6",
+      "b": "P19",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V12",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 5.263698630136985,
+      "q": 1.8150684931506849,
+      "a": "P7",
+      "b": "P20",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V13",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P8",
+      "b": "P9",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V14",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P9",
+      "b": "P10",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V15",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 8.09417808219178,
+      "q": 2.7910958904109586,
+      "a": "P9",
+      "b": "P13",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V16",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P10",
+      "b": "P11",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V17",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 14.79794520547945,
+      "q": 5.102739726027397,
+      "a": "P11",
+      "b": "P15",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V18",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P12",
+      "b": "P13",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V19",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 7.895547945205479,
+      "q": 2.7226027397260273,
+      "a": "P12",
+      "b": "P21",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V20",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P13",
+      "b": "P14",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V21",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P14",
+      "b": "P15",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V22",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 14.202054794520546,
+      "q": 4.897260273972602,
+      "a": "P14",
+      "b": "P22",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V23",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P15",
+      "b": "P16",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V24",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P16",
+      "b": "P17",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V25",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 15.344178082191778,
+      "q": 5.291095890410958,
+      "a": "P16",
+      "b": "P23",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V26",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P17",
+      "b": "P18",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V27",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P18",
+      "b": "P19",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V28",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 12.613013698630134,
+      "q": 4.34931506849315,
+      "a": "P18",
+      "b": "P24",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V29",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P19",
+      "b": "P20",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V30",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 8.839041095890408,
+      "q": 3.047945205479452,
+      "a": "P19",
+      "b": "P25",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V31",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 5.263698630136985,
+      "q": 1.8150684931506849,
+      "a": "P20",
+      "b": "P26",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V32",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P21",
+      "b": "P22",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V33",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P22",
+      "b": "P23",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V34",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P23",
+      "b": "P24",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V35",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P24",
+      "b": "P25",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "V36",
+      "type": "viga",
+      "w": 25,
+      "h": 50,
+      "g": 0.0,
+      "q": 0.0,
+      "a": "P25",
+      "b": "P26",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B1",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 0.0,
+      "q": 0,
+      "a": "P1",
+      "b": "P2",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B2",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 0.0,
+      "q": 0,
+      "a": "P1",
+      "b": "P8",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B3",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 0.0,
+      "q": 0,
+      "a": "P2",
+      "b": "P3",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B4",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P3",
+      "b": "P4",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B5",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 0.0,
+      "q": 0,
+      "a": "P3",
+      "b": "P10",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B6",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P4",
+      "b": "P5",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B7",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 0.0,
+      "q": 0,
+      "a": "P4",
+      "b": "P11",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B8",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P5",
+      "b": "P6",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B9",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 2.410714285714286,
+      "q": 0,
+      "a": "P5",
+      "b": "P17",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B10",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P6",
+      "b": "P7",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B11",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P6",
+      "b": "P19",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B12",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P7",
+      "b": "P20",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B13",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 0.0,
+      "q": 0,
+      "a": "P8",
+      "b": "P9",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B14",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P9",
+      "b": "P10",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B15",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P9",
+      "b": "P13",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B16",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P10",
+      "b": "P11",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B17",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P11",
+      "b": "P15",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B18",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P12",
+      "b": "P13",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B19",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P12",
+      "b": "P21",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B20",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P13",
+      "b": "P14",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B21",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P14",
+      "b": "P15",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B22",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P14",
+      "b": "P22",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B23",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P15",
+      "b": "P16",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B24",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P16",
+      "b": "P17",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B25",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P16",
+      "b": "P23",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B26",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P17",
+      "b": "P18",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B27",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P18",
+      "b": "P19",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B28",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P18",
+      "b": "P24",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B29",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P19",
+      "b": "P20",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B30",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P19",
+      "b": "P25",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B31",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P20",
+      "b": "P26",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B32",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P21",
+      "b": "P22",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B33",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P22",
+      "b": "P23",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B34",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P23",
+      "b": "P24",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B35",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P24",
+      "b": "P25",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "B36",
+      "type": "baldrame",
+      "w": 25,
+      "h": 40,
+      "g": 3.5,
+      "q": 0,
+      "a": "P25",
+      "b": "P26",
+      "bars": 2,
+      "dia": 16,
+      "topBars": 2,
+      "topDia": 16,
+      "cover": 30,
+      "stir": 6.3,
+      "shearLimit": null,
+      "ec41": {
+        "spacing": 150,
+        "legs": 2
+      }
+    },
+    {
+      "id": "L1",
+      "type": "laje",
+      "length": 4.497716894977168,
+      "width": 4.2465753424657535,
+      "h": 12,
+      "g": 1.35,
+      "q": 1.5,
+      "planX33": 3.013699,
+      "planY33": 8.105023,
+      "source51": "Garagem — faixa unidirecional em X; hipótese"
+    },
+    {
+      "id": "L2",
+      "type": "laje",
+      "length": 1.141552511415525,
+      "width": 1.3926940639269405,
+      "h": 12,
+      "g": 1.35,
+      "q": 1.5,
+      "planX33": 7.511416,
+      "planY33": 8.105023,
+      "source51": "Entrada — faixa unidirecional em X; hipótese"
+    },
+    {
+      "id": "L3",
+      "type": "laje",
+      "length": 3.7214611872146115,
+      "width": 3.0821917808219177,
+      "h": 12,
+      "g": 1.35,
+      "q": 1.5,
+      "planX33": 4.931507,
+      "planY33": 5.022831,
+      "source51": "Dormitório central — faixa unidirecional em X; hipótese"
+    },
+    {
+      "id": "L4",
+      "type": "laje",
+      "length": 3.0821917808219177,
+      "width": 4.474885844748858,
+      "h": 12,
+      "g": 1.35,
+      "q": 1.5,
+      "planX33": 8.652968,
+      "planY33": 5.022831,
+      "source51": "Sala — faixa unidirecional em X; hipótese"
+    },
+    {
+      "id": "L5",
+      "type": "laje",
+      "length": 4.360730593607306,
+      "width": 4.474885844748858,
+      "h": 12,
+      "g": 1.35,
+      "q": 1.5,
+      "planX33": 11.73516,
+      "planY33": 5.022831,
+      "source51": "Cozinha — faixa unidirecional em X; hipótese"
+    },
+    {
+      "id": "L6",
+      "type": "laje",
+      "length": 2.420091324200913,
+      "width": 4.474885844748858,
+      "h": 12,
+      "g": 1.35,
+      "q": 1.5,
+      "planX33": 16.09589,
+      "planY33": 5.022831,
+      "source51": "Área adjacente à cozinha — faixa unidirecional em X; hipótese"
+    },
+    {
+      "id": "L7",
+      "type": "laje",
+      "length": 3.6301369863013697,
+      "width": 3.515981735159817,
+      "h": 12,
+      "g": 1.35,
+      "q": 1.5,
+      "planX33": 3.767123,
+      "planY33": 1.506849,
+      "source51": "Dormitório inferior — faixa unidirecional em X; hipótese"
+    },
+    {
+      "id": "L8",
+      "type": "laje",
+      "length": 2.8995433789954337,
+      "width": 3.515981735159817,
+      "h": 12,
+      "g": 1.35,
+      "q": 1.5,
+      "planX33": 7.39726,
+      "planY33": 1.506849,
+      "source51": "Circulação e banheiro — faixa unidirecional em X; hipótese"
+    },
+    {
+      "id": "L9",
+      "type": "laje",
+      "length": 4.155251141552511,
+      "width": 3.515981735159817,
+      "h": 12,
+      "g": 1.35,
+      "q": 1.5,
+      "planX33": 10.296804,
+      "planY33": 1.506849,
+      "source51": "Suíte — faixa unidirecional em X; hipótese"
+    },
+    {
+      "id": "L10",
+      "type": "laje",
+      "length": 1.643835616438356,
+      "width": 3.515981735159817,
+      "h": 12,
+      "g": 1.35,
+      "q": 1.5,
+      "planX33": 14.452055,
+      "planY33": 1.506849,
+      "source51": "Banheiro da suíte — faixa unidirecional em X; hipótese"
+    },
+    {
+      "id": "L11",
+      "type": "laje",
+      "length": 2.420091324200913,
+      "width": 3.515981735159817,
+      "h": 12,
+      "g": 1.35,
+      "q": 1.5,
+      "planX33": 16.09589,
+      "planY33": 1.506849,
+      "source51": "Área de serviço — faixa unidirecional em X; hipótese"
+    },
+    {
+      "id": "S1",
+      "type": "sapata",
+      "a": "P1",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 57.77691348030822,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S2",
+      "type": "sapata",
+      "a": "P2",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 44.698944480308214,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S3",
+      "type": "sapata",
+      "a": "P3",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 52.66054666780821,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S4",
+      "type": "sapata",
+      "a": "P4",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 37.04076950000001,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S5",
+      "type": "sapata",
+      "a": "P5",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 105.8981444097358,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S6",
+      "type": "sapata",
+      "a": "P6",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 100.98139766267121,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S7",
+      "type": "sapata",
+      "a": "P7",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 52.54667507363013,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S8",
+      "type": "sapata",
+      "a": "P8",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 50.520919417808216,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S9",
+      "type": "sapata",
+      "a": "P9",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 53.252422990582176,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S10",
+      "type": "sapata",
+      "a": "P10",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 37.6322660625,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S11",
+      "type": "sapata",
+      "a": "P11",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 67.70963544520546,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S12",
+      "type": "sapata",
+      "a": "P12",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 45.270783215753426,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S13",
+      "type": "sapata",
+      "a": "P13",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 52.65025324058218,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S14",
+      "type": "sapata",
+      "a": "P14",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 71.84725768407534,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S15",
+      "type": "sapata",
+      "a": "P15",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 63.21053644520546,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S16",
+      "type": "sapata",
+      "a": "P16",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 71.63079480136986,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S17",
+      "type": "sapata",
+      "a": "P17",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 90.8981454722358,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S18",
+      "type": "sapata",
+      "a": "P18",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 71.00711981164383,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S19",
+      "type": "sapata",
+      "a": "P19",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 125.52444703510272,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S20",
+      "type": "sapata",
+      "a": "P20",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 81.03275184246574,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S21",
+      "type": "sapata",
+      "a": "P21",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 56.52078127825342,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S22",
+      "type": "sapata",
+      "a": "P22",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 84.65976143407534,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S23",
+      "type": "sapata",
+      "a": "P23",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 89.75579598886986,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S24",
+      "type": "sapata",
+      "a": "P24",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 77.56961906164383,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S25",
+      "type": "sapata",
+      "a": "P25",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 60.7305497474315,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    },
+    {
+      "id": "S26",
+      "type": "sapata",
+      "a": "P26",
+      "length": 1.0,
+      "width": 1.0,
+      "h": 40,
+      "g": 44.77774651883561,
+      "soil": null,
+      "soilSource30": "Não informado: exige investigação do terreno",
+      "ec41": {
+        "mx": null,
+        "my": null
+      }
+    }
+  ],
+  "model": "simple",
+  "elastic": 30000,
+  "gc": 1.4,
+  "gs": 1.15,
+  "defLimit": 250,
+  "clearLimit": 25,
+  "ec41": {
+    "aggregate": 19
+  },
+  "loadCatalog": [],
+  "newPlan51": true,
+  "spt30": {
+    "rows": [],
+    "notes": "Sem laudo aplicável a esta obra. Tensão admissível não informada."
+  },
+  "source51": "Eixos aproximados traçados sobre NVA PANTA.pdf. Escala pela cota 25,00 m. Laje 12 cm em X, G adicional 1,35 (revestimentos/cobertura equivalente), Q 1,50 kN/m² de ensaio; baldrames 3,5 kN/m ponderado nas paredes propostas. Vento não incluído; garagem considerada coberta. Pilares/sapatas do motor anterior com reações biapoiadas de serviço, não com as reações do pórtico espacial. Sapatas e armaduras apenas hipóteses geométricas; não executar."
+}

@@ -1,0 +1,10 @@
+Estrutura Clara V5.2
+
+Atualização: pranchas agrupadas por famílias de elementos iguais.
+- Vigas agrupadas em famílias VA, VB, VC... conforme seção e armadura-base.
+- Baldrames agrupados em famílias BA, BB...
+- Pilares agrupados em famílias PA, PB...
+- Sapatas e lajes também são agrupadas por geometria equivalente.
+- As pranchas gerais permanecem disponíveis.
+
+Observação: agrupamento preliminar para revisão técnica. Verifique variações locais, apoios, comprimentos, esforços e detalhamento antes da execução.

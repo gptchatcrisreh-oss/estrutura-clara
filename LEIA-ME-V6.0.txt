@@ -1,0 +1,10 @@
+ESTRUTURA CLARA 6.0 — INTEGRAÇÃO DE ESTUDOS E DIAGNÓSTICO DE FUNDAÇÕES
+
+Não é projeto executivo nem software certificado. A versão preserva o modelo original de Águas Lindas e não altera automaticamente as geometrias ou valores geotécnicos.
+1. Execute a central de agentes, após conferir os casos e hipóteses de estudo.
+2. Aplique as propostas preliminares de vigas/baldrames somente após confirmação. É possível desfazer a última aplicação se o modelo não tiver sido editado. Exporte um backup antes.
+3. Gere novamente as pranchas. As notas complementares utilizam o relatório atual da central quando disponível. Os comprimentos de corte definitivos continuam pendentes.
+4. Cinco sapatas centradas extrapolam a divisa e quatro pares se sobrepõem no modelo de estudo. Exige revisão da concepção de fundações e parâmetros geotécnicos. Não foram reduzidas nem deslocadas automaticamente.
+5. Permanecem necessárias combinações completas, vento, análise integrada, segunda ordem, verificação integral de resistência, ELS, detalhamento e confirmação profissional. Nenhuma comparação parcial elimina a verificação normativa obrigatória.
+
+Referências consultadas: Bastos/UNESP, Ancoragem e Emendas (https://wwwp.feb.unesp.br/pbastos/concreto2/Ancoragem.pdf), Vigas (https://wwwp.feb.unesp.br/pbastos/concreto2/Vigas.pdf), Pilares (https://wwwp.feb.unesp.br/pbastos/concreto2/Pilares.pdf), Sapatas (https://wwwp.feb.unesp.br/pbastos/concreto3/Sapatas.pdf); catálogo oficial ABNT (https://www.abntcatalogo.com.br/). Referências didáticas não substituem texto integral atualizado das normas.

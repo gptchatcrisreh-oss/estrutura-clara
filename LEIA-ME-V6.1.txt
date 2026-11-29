@@ -1,0 +1,1 @@
+V6.1 — Corrige require is not defined: exportação global EC50 e resolução segura das dependências. Modelo e chaves de armazenamento preservados. Teste teste61.js executa os módulos sem require nem module; interface publicada não testada. Pendências estruturais permanecem.
