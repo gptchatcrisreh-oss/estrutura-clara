@@ -1,4 +1,4 @@
-# Estrutura Clara V7.0 — GitHub Pages
+# Estrutura Clara V7.1 — GitHub Pages
 
 Estudo preliminar; não é projeto liberado para execução.
 
@@ -15,3 +15,6 @@ Este pacote mantém o código e os recursos da versão V6.9 e acrescenta o estud
 
 ## V7.0
 Importe localmente o backup estrutura-clara-backup-V69(1).json (não publique o JSON). Abra V7.0 e gere o estudo. O modelo não transfere cargas ao concreto nem aprova perfis.
+
+## V7.1
+Mantenha a V7.0 disponível. Importe o backup local V7.0 ou use os dados já salvos no navegador. Selecione GERAR ESTUDO OTIMIZADO V7.1. Não publique a memória JSON do usuário. Eixos sobrepostos são unidos, conservando as áreas tributárias e todos os apoios geométricos. Propriedades brutas do U enrijecido calculadas por linha média idealizada, sem raios de dobra. Q, fy e W não foram presumidos; W, se informado, é um cenário vertical uniforme isolado. Não é verificação normativa; não executar. Testes numéricos realizados com a memória V7.0 enviada. Teste de interface bloqueado pelo ambiente do navegador.
