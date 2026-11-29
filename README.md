@@ -1,3 +1,9 @@
+# Estrutura Clara V7.2 — pacote completo GitHub Pages
+
+Extraia o ZIP e envie o conteúdo à raiz do repositório. Configure Pages: main / (root). Preserve o backup JSON local e importe-o se necessário; não publique backups privados. Plantas e dados incorporados no site são públicos.
+
+V7.2: comparação preliminar de perfis simples e duplos com peso adicional. Não equivale à verificação normativa ou autorização de execução.
+
 # Estrutura Clara V7.1 — GitHub Pages
 
 Estudo preliminar; não é projeto liberado para execução.
