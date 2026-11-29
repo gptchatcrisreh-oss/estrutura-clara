@@ -1,0 +1,6 @@
+ESTRUTURA CLARA — MÓDULO DE AUDITORIA (PROTÓTIPO)
+Abra index.html em navegador moderno (preferencialmente HTTPS ou localhost). Não substitua o index.html do site existente. Este pacote não contém o motor estrutural nem os dados anteriores.
+
+O protótipo calcula SHA-256 do arquivo-base e dos relatórios, registra declarações de revisão e exporta um manifesto JSON. Os documentos originais não são incluídos no manifesto. Não há armazenamento persistente, autenticação, verificação de assinatura, integração CREA ou validação de cálculos. A emissão executiva permanece bloqueada.
+
+Integração necessária: guardar modelo canônico, versão do motor, resultados e evidências em armazenamento persistente; aplicar controle de acesso e trilha de auditoria no servidor; verificar identidade, documentação e assinaturas quando aplicáveis; vincular aprovação à revisão exata; invalidar aprovações após mudanças relevantes; exigir confirmação de todas as verificações aplicáveis e aprovação técnica antes de autorizar emissão. A revisão do software e a revisão de cada projeto são processos distintos.

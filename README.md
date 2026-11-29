@@ -1,0 +1,17 @@
+# Estrutura Clara V7.0 — GitHub Pages
+
+Estudo preliminar; não é projeto liberado para execução.
+
+## Publicar sem comandos
+1. Extraia o ZIP no Windows (botão direito > Extrair tudo).
+2. No repositório GitHub, selecione Adicionar arquivo > Carregar arquivos.
+3. Abra a pasta extraída e arraste todos os arquivos e a pasta auditoria, não a pasta externa nem o ZIP. O index.html deve estar na raiz do repositório. Inclua .nojekyll se estiver visível.
+4. Confirme em Commit changes (Confirmar alterações).
+5. Em Settings (Configurações) > Pages, selecione Deploy from a branch, branch main (ou a branch padrão do repositório), pasta /(root), e Save.
+6. Aguarde a publicação e clique em Visit site. As próximas alterações nessa branch serão publicadas automaticamente.
+
+## Dados e privacidade
+Este pacote mantém o código e os recursos da versão V6.9 e acrescenta o estudo V7.0, incluindo a planta e os dados de exemplo já incorporados ao código. Não publique se esses dados ou plantas forem confidenciais. O repositório público torna os arquivos acessíveis a terceiros. Os backups históricos e scripts de teste foram retirados do pacote de publicação, não do seu ZIP original. Guarde os backups JSON localmente e importe no novo endereço caso necessário; localStorage não migra entre domínios.
+
+## V7.0
+Importe localmente o backup estrutura-clara-backup-V69(1).json (não publique o JSON). Abra V7.0 e gere o estudo. O modelo não transfere cargas ao concreto nem aprova perfis.
