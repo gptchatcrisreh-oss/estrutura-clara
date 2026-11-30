@@ -5,7 +5,7 @@ function signature(p){const {ec97anchorSolutions,...model}=p;return JSON.stringi
 function study(p,inputs={}){const a=root.EC97Anchor.study(p), by=new Map(p.elements.map(e=>[e.id,e])), sig=signature(p);let rows=a.rows.map(r=>{
  let phi=r.phi,k=key(r),e=by.get(r.id),raw=inputs.groups?.[k],valid=raw&&inputs.signature===sig,v=valid?raw:null;
  let D=pos(phi)&&phi<32?(phi<20?5:8)*phi:null, R=D!==null?(D+phi)/2:null, tail=R!==null?8*phi:null;
- let cont=r.opposite.filter(id=>{let b=by.get(id);return b&&b.w===e.w&&b.h===e.h&&b.cover===e.cover&&b.stir===e.stir&&(r.face==='superior'?b.topBars===r.n&&b.topDia===phi:b.bars===r.n&&b.dia===phi);});
+ let cont=r.opposite.filter(id=>{let b=by.get(id);return b&&b.w===e.w&&b.h===e.h&&b.cover===e.cover&&b.stir===e.stir&&JSON.stringify(root.EC98?.geometry(p,b)?.[r.face==='superior'?'top':'bot']?.rows)===JSON.stringify(root.EC98?.geometry(p,e)?.[r.face==='superior'?'top':'bot']?.rows)&&(r.face==='superior'?b.topBars===r.n&&b.topDia===phi:b.bars===r.n&&b.dia===phi);});
  let A=pos(phi)&&Number.isInteger(r.n)&&r.n>0?r.n*Math.PI*phi*phi/4:null, Fcap=A!==null?A*a.fyd/1000:null;
  let poor=r.poor, available=r.avail, min=poor===null?null:Math.max(.3*poor,10*phi,100);
  // Full stress screening, with no hook credit on the nominal projection.

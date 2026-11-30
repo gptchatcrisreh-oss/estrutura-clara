@@ -68,23 +68,25 @@ function detail55(e,x,top,cw,rh){
   const sw=2*w*k,sh=2*h*k;rect(cx,cy,sw,sh);dim([cx,cy],[cx+sw,cy],-140,fmt(w,0));dim([cx,cy],[cx,cy+sh],140,fmt(h,0));text(cx,cy+sh+160,`CORTE A-A | 1:${fmt(scale/2,1)}`,105);
   let c=e.cover,s=e.stir,good=num(c)&&c>=0&&pos(s)&&2*(c+s)<Math.min(w,h);
   if(good){rect(cx+2*c*k,cy+2*c*k,sw-4*c*k,sh-4*c*k,'ESQUEMAS');}
+  const layered=globalThis.EC98?.geometry(project,e);
   for(let [topbar,n,d,mark] of [[true,e.topBars,e.topDia,'N1'],[false,e.bars,e.dia,'N2']]){
-    let yy=topbar?by+bh+470:by-560;
-    let st=sched62(e),v=topbar?st?.top:st?.bottom;let label=`${mark} ${topbar?'SUP':'INF'}: ${val55(n,d)} | reta geom. ${v?fmt(v.axisLength/10,1)+' cm':'—'}`;
-    text(bx,yy+115,label,110,'ACO');
-    if(!good||!barOK55(n,d)||w-2*(c+s+d/2)<(n-1)*d||h<=2*(c+s+d/2)){check(e,mark+' armadura ausente ou geometria incompativel');continue;}
-    // V9.6: reta no vao e representacao isolada com ganchos simbolicos; sem escala de montagem.
-    const off=c+s+d/2, yy2=topbar?by+bh-off*k:by+off*k;
-    if(L>2*off){line([bx+off*k,yy2],[bx+bl-off*k,yy2],'ACO');
-      // Dobras no desenho da propria barra isolada, em camada ESQUEMAS. As dimensoes graficas nao sao comprimentos de corte.
-      const x0=bx+off*k,x1=bx+bl-off*k,rr=Math.min(50,(x1-x0)/8)*k,leg=65*k,dir=topbar?-1:1;
-      if(rr>0&&x1-x0>2*rr){line([x0+rr,yy],[x1-rr,yy],'ESQUEMAS');for(let side of [-1,1]){let x=side<0?x0:x1,center=x-side*rr,prev=[center,yy];for(let i=1;i<=8;i++){let a=i*Math.PI/16,pt=[center+side*rr*Math.sin(a),yy+dir*rr*(1-Math.cos(a))];line(prev,pt,'ESQUEMAS');prev=pt;}line(prev,[x,yy+dir*(rr+leg)],'ESQUEMAS');}}else line([x0,yy],[x1,yy],'ESQUEMAS');
+    const f=topbar?layered?.top:layered?.bot,yy=topbar?by+bh+470:by-560;
+    if(!good||!layered?.ok||!f){note(bx,yy+115,mark+' ARRANJO PENDENTE - nao desenhar corte invalido');check(e,mark+' geometria incompativel');continue;}
+    text(bx,yy+115,`${mark}: ${f.rows.map((r,i)=>mark+(f.rows.length>1?String.fromCharCode(65+i):'')+' '+r.n+' D'+fmt(d,1)).join(' / ')} | d=${fmt(f.d,1)} mm`,105,'ACO');
+    for(let [i,r] of f.rows.entries()){
+      let off=r.off,yy2=topbar?by+bh-off*k:by+off*k;
+      if(L>2*off){line([bx+off*k,yy2],[bx+bl-off*k,yy2],'ACO');
+        // Separate schematic bar shapes by layer; no fabrication lengths or radii.
+        const ybar=yy+(topbar?1:-1)*i*145, x0=bx+off*k,x1=bx+bl-off*k,rr=Math.min(50,(x1-x0)/8)*k,leg=65*k,dir=topbar?-1:1;
+        if(rr>0&&x1-x0>2*rr){line([x0+rr,ybar],[x1-rr,ybar],'ESQUEMAS');for(let side of [-1,1]){let x=side<0?x0:x1,center=x-side*rr,prev=[center,ybar];for(let j=1;j<=8;j++){let a=j*Math.PI/16,pt=[center+side*rr*Math.sin(a),ybar+dir*rr*(1-Math.cos(a))];line(prev,pt,'ESQUEMAS');prev=pt;}line(prev,[x,ybar+dir*(rr+leg)],'ESQUEMAS');}}
+      }
+      for(let u of r.xs)circle(cx+2*k*u,cy+2*k*(topbar?h-off:off),d*k);
     }
-    for(let j=0;j<n;j++)circle(cx+2*k*(n===1?w/2:off+j*(w-2*off)/(n-1)),cy+2*k*(topbar?h-off:off),d*k);
+    if(f.rows.length>1){let y1=cy+2*k*(topbar?h-f.rows[0].off:f.rows[0].off),y2=cy+2*k*(topbar?h-f.rows[1].off:f.rows[1].off);dim([cx+sw,y1],[cx+sw,y2],-100,fmt(f.minV+d,1)+' eixos');}
   }
   const spacing=e.ec41?.spacing, schedule=sched62(e);
   text(bx,by-850,`N3 ESTRIBO: D${fmt(s,1)} | c/${pos(spacing)?fmt(spacing,0)+' mm (informado)':'PEND.'} | Q est.: ${schedule?.stir?.count??'—'} | corte PEND.`,105,'ACO');
-  note(bx,by-1080,'N1/N2: dobras simbolicas SEM ESCALA; corte/ancoragem PEND.');
+  note(bx,by-1080,'N1/N2 A/B: dobras simbolicas SEM ESCALA; corte/ancoragem PEND.');
   if(extra57?.torsion){let t=extra57.torsion;note(bx,by-1260,`ESTUDO T: Al=${fmt(t.Al,0)} mm2 | At/s=${fmt(t.AtPerS,3)} | V-T=${fmt(t.interaction,2)}`);}
   if(extra57?.anchors?.length){note(bx,by-1430,`lb N1/N2: ${extra57.anchors.map(a=>fmt(a.lb,0)).join('/')} mm | ancoragem real PEND.`);}
   if(extra58?.baldrame?.proposal?.bot){let a=extra58.baldrame.proposal;note(bx,by-1600,`ESTUDO 58: inf ${a.bot.n} D${fmt(a.bot.phi)}; sup ${a.top.n} D${fmt(a.top.phi)}; est c/${fmt(a.shear.spacing,0)}`);}else if(extra58?.torsion){note(bx,by-1600,`ESTUDO 58: soma Al=${fmt(extra58.torsion.long,0)} mm2; distribuicao PEND.`);}
@@ -118,7 +120,7 @@ function sheets55(type,items){
  const rowH=beam?270:350;
  function tableRow(fields){fields.forEach((v,i)=>text(tx+col[i]+60,ty-rowH*.7,v,105));rect(tx,ty-rowH,tw,rowH,'QUADROS');for(let j=1;j<col.length;j++)line([tx+col[j],ty],[tx+col[j],ty-rowH],'QUADROS');ty-=rowH;}
  tableRow(headers);
- for(let e of batch){if(beam){for(let [mark,n,d] of [['N1 sup',e.topBars,e.topDia],['N2 inf',e.bars,e.dia],['N3 est',null,e.stir]]){const est=mark==='N3 est',sch=sched62(e),v=mark==='N1 sup'?sch?.top:sch?.bottom;tableRow([e.id,mark,est?(sch?.stir?String(sch.stir.count)+'*':'PEND.'):barOK55(n,d)?String(n):'PEND.',pos(d)?fmt(d,1):'PEND.',est?(pos(e.ec41?.spacing)?fmt(e.ec41.spacing,0):'PEND.'):'-', !est&&v?fmt(v.axisLength/10,1):'PEND.',!est&&v?fmt(v.total,2):'PEND.',est?'Contorno':barOK55(n,d)?'Reta*':'PEND.']);}}else tableRow([e.id,type==='pilar'?`${fmt(e.w*10,0)} x ${fmt(e.h*10,0)}`:`${fmt(e.length*1000,0)} x ${fmt(e.width*1000,0)}`,type==='pilar'?fmt(e.length*1000,0):fmt(e.h*10,0),map57.get(e.id)?.column?.proposal?`${map57.get(e.id).column.proposal.n} D${fmt(map57.get(e.id).column.proposal.phi)}*`:map58.get(e.id)?.slab?.proposal?`D${fmt(map58.get(e.id).slab.proposal.phi)} c/${fmt(map58.get(e.id).slab.proposal.spacing,0)}*`:map57.get(e.id)?.ground62?'qmax estudo':'PEND.']);}
+ for(let e of batch){if(beam){for(let [mark,n,d] of [['N1 sup',e.topBars,e.topDia],['N2 inf',e.bars,e.dia],['N3 est',null,e.stir]]){const est=mark==='N3 est',sch=sched62(e),v=mark==='N1 sup'?sch?.top:sch?.bottom;tableRow([e.id,mark,est?(sch?.stir?String(sch.stir.count)+'*':'PEND.'):barOK55(n,d)?String(n):'PEND.',pos(d)?fmt(d,1):'PEND.',est?(pos(e.ec41?.spacing)?fmt(e.ec41.spacing,0):'PEND.'):'-', !est&&v&&!(globalThis.EC98?.geometry(project,e)?.[mark==='N1 sup'?'top':'bot']?.rows.length>1)?fmt(v.axisLength/10,1):'PEND.',!est&&v&&!(globalThis.EC98?.geometry(project,e)?.[mark==='N1 sup'?'top':'bot']?.rows.length>1)?fmt(v.total,2):'PEND.',est?'Contorno':globalThis.EC98?.geometry(project,e)?.[mark==='N1 sup'?'top':'bot']?.rows.map(r=>r.n).join('+')||'PEND.']);}}else tableRow([e.id,type==='pilar'?`${fmt(e.w*10,0)} x ${fmt(e.h*10,0)}`:`${fmt(e.length*1000,0)} x ${fmt(e.width*1000,0)}`,type==='pilar'?fmt(e.length*1000,0):fmt(e.h*10,0),map57.get(e.id)?.column?.proposal?`${map57.get(e.id).column.proposal.n} D${fmt(map57.get(e.id).column.proposal.phi)}*`:map58.get(e.id)?.slab?.proposal?`D${fmt(map58.get(e.id).slab.proposal.phi)} c/${fmt(map58.get(e.id).slab.proposal.spacing,0)}*`:map57.get(e.id)?.ground62?'qmax estudo':'PEND.']);}
 
  ty-=500;for(let s of ['NOTAS','Cotas em mm; conferir a geometria.','N1/N2: reta* entre eixos, nao comprimento de corte.','N3: Qtd* estimada no vao entre eixos; zonas pendentes.','PEND. = dado ou verificacao ausente.','Dobras N1/N2 simbolicas, sem escala; ancoragens PEND.','Nao usar para execucao sem revisao tecnica.','Escalas indicadas: impressao A0 a 100%.','Cortes ampliados no CAD; cotas reais.']){text(tx,ty,s,120,s==='NOTAS'?'TEXTOS':'PENDENCIAS');ty-=260;}
  let foot=bot+600;rect(right55,foot,W55-right55-400,2500,'QUADROS');text(tx,foot+2140,'ESTRUTURA CLARA',240);text(tx,foot+1790,short55(project.name,65),125);text(tx,foot+1420,names55[type],180);text(tx,foot+1030,`PRANCHA ${pg}/${total} | A0 | REV. 00`,145);text(tx,foot+690,'ESTUDO PRELIMINAR - SEM APROVACAO',125,'PENDENCIAS');text(tx,foot+350,'Responsavel tecnico: a preencher',120);
