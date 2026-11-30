@@ -71,3 +71,10 @@ Abra a seção no início do site. Carregue o exemplo fictício ou informe E, ν
 - Os quantitativos de concreto são geométricos brutos (lajes EPS sem desconto de vazios) e o aço reto inferior é parcial; não constituem lista de compras. Os perfis são candidatos, comprimentos de eixo, sem chapas, ligações, chumbadores ou diagonais.
 - A geração não substitui a verificação normativa, os dados reais de vento, aço, ancoragens, estabilidade, fundações/solo e validação por engenheiro responsável com ART. Não executar. Os resultados fictícios continuam marcados como tais. Nenhum DWG nativo é gerado.
 - Caso a cobertura não possa ser calculada, a central indica o motivo e só permite exportar as pranchas de concreto; não inventa resultados.
+
+## V9.1 — Estúdio interativo de diagramas e CAD
+
+- No topo, selecione o modelo e a combinação, clique em CALCULAR E VISUALIZAR. O pórtico EC50 oferece N, Vy, Vz, My, Mz e T em eixos locais; o modelo linear EC2 oferece M, V e flecha D em G+Q nominal. A planta seleciona a barra por clique ou teclado; use o filtro para distinguir vigas e baldrames coincidentes, zoom, arraste e tela cheia. O cursor indica valores amostrados, não extremos analíticos exatos.
+- DXF do diagrama selecionado em mm no eixo longitudinal; escala gráfica das ordenadas indicada no arquivo. Exportação também SVG e CSV. Os botões CAD de concreto/cobertura acionam a central V9.0 e baixam DXF com unidades originais (mm/m). As pranchas anteriores foram preservadas.
+- Nenhuma modificação no cadastro nem aplicação automática das cargas de cobertura. Os gráficos usam os motores existentes, não uma nova validação normativa. Não há diagramas metálicos completos nem DWG nativo; o CAD de cobertura continua disponível. NÃO EXECUTAR.
+- Teste local Chromium com scripts do pacote incorporados e modelo EC81: 69 barras no pórtico, 78 barras no modelo linear, seleção de elementos, cursor, zoom, exportações DXF/SVG/CSV, concreto e cobertura. DXF lidos e auditados por ezdxf sem erros ou reparos. Navegação HTTP local bloqueada; publicação GitHub não testada.
