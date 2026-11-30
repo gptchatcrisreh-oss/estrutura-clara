@@ -62,3 +62,12 @@ Abra a seção no início do site. Carregue o exemplo fictício ou informe E, ν
 - Malha lateral 2 DOF por nó, barras articuladas com rigidez axial bilateral, deslocamento vertical impedido, bases fixas e distribuição horizontal igual por nó. Teste de pivôs de Cholesky, bloqueio de mecanismos e cálculo de forças axiais/resíduo. Não é análise espacial completa, de segunda ordem, flambagem ou modelo de tirantes só à tração. Os esforços adicionais não são aplicados ao concreto.
 - Chumbadores: área de aço necessária apenas por tração vertical centrada, com tensão indicada e divisão uniforme entre 2 ou 4 chumbadores. O diâmetro é candidato de triagem (áreas de rosca métrica usuais), não é seleção de produto. Não verifica profundidade, cone, bordas, grupo, interação, cisalhamento, chapa, solda ou forças laterais. Não executar.
 - Cenário fictício de teste EC74: 163 trechos, 74 bases, 161 nós, 166 diagonais verticais e 154 no plano; 72 pivôs pequenos sem diagonais, zero com todas as candidatas. Equilíbrio linear verificado nos quatro sentidos com 5 kN hipotéticos; não implica aprovação. Aços e forças fictícios. Teste do navegador local bloqueado pelo ambiente.
+
+## V9.0 — Central de emissão de pranchas (estudo preliminar)
+
+- Use **GERAR TODAS AS PRANCHAS** no topo da página. A central usa o cadastro ativo, sem aplicar as reações da cobertura ao concreto nem alterar armaduras.
+- Seleção individual e exportação SVG; impressão de todas as pranchas em PDF A0 paisagem (sem margens ou cabeçalhos, ajuste à página, cotas a conferir); DXF separado de concreto (mm) e cobertura (m); memória e backup JSON.
+- A cobertura é emitida sem as diagonais adicionais candidatas da V8.2, como hipótese solicitada. Isso NÃO comprova estabilidade. A V8.2 permanece acessível para comparar alternativas. Platibanda não equivale a travamento; não se atribui resistência ao EPS.
+- Os quantitativos de concreto são geométricos brutos (lajes EPS sem desconto de vazios) e o aço reto inferior é parcial; não constituem lista de compras. Os perfis são candidatos, comprimentos de eixo, sem chapas, ligações, chumbadores ou diagonais.
+- A geração não substitui a verificação normativa, os dados reais de vento, aço, ancoragens, estabilidade, fundações/solo e validação por engenheiro responsável com ART. Não executar. Os resultados fictícios continuam marcados como tais. Nenhum DWG nativo é gerado.
+- Caso a cobertura não possa ser calculada, a central indica o motivo e só permite exportar as pranchas de concreto; não inventa resultados.
